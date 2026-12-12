@@ -1,0 +1,335 @@
+{
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "cryptography": "46.0.4",
+  "results": [
+    {
+      "id": "DB01-cross-tenant-FK",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "DB02-self-edge",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "DB03-concurrent-lock",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "DB04-rollback",
+      "expected": "S1",
+      "actual": "S1",
+      "status": "PASS"
+    },
+    {
+      "id": "DB05-first-CAS",
+      "expected": 1,
+      "actual": 1,
+      "status": "PASS"
+    },
+    {
+      "id": "DB06-stale-CAS",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "DB07-migration-rollback",
+      "expected": [
+        1,
+        false
+      ],
+      "actual": [
+        1,
+        false
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "DB08-migration-preserve",
+      "expected": [
+        2,
+        3
+      ],
+      "actual": [
+        2,
+        3
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "BE01-own-read",
+      "expected": [
+        200,
+        {
+          "id": "1",
+          "label": "S1"
+        }
+      ],
+      "actual": [
+        200,
+        {
+          "id": "1",
+          "label": "S1"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "BE02-cross-scope",
+      "expected": [
+        403,
+        {}
+      ],
+      "actual": [
+        403,
+        {}
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "BE03-unknown-role",
+      "expected": [
+        403,
+        {}
+      ],
+      "actual": [
+        403,
+        {}
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "BE04-reader-write",
+      "expected": [
+        403,
+        {}
+      ],
+      "actual": [
+        403,
+        {}
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "BE05-editor-write-gate",
+      "expected": [
+        200,
+        {
+          "id": "1",
+          "label": "S1"
+        }
+      ],
+      "actual": [
+        200,
+        {
+          "id": "1",
+          "label": "S1"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "BE06-no-token",
+      "expected": [
+        403,
+        {}
+      ],
+      "actual": [
+        403,
+        {}
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "BE07-revoke",
+      "expected": [
+        403,
+        {}
+      ],
+      "actual": [
+        403,
+        {}
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SEC01-restore",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "SEC02-tamper",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "SEC03-scope-AAD",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "SEC04-wrong-key",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "SEC05-authentic-invalid-schema",
+      "expected": false,
+      "actual": false,
+      "status": "PASS"
+    },
+    {
+      "id": "SEC06-invalid-restore-no-change",
+      "expected": [
+        false,
+        [
+          "OLD"
+        ]
+      ],
+      "actual": [
+        false,
+        [
+          "OLD"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SEC07-duplicate-rollback",
+      "expected": [
+        false,
+        [
+          "OLD"
+        ]
+      ],
+      "actual": [
+        false,
+        [
+          "OLD"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SEC08-clean-restore",
+      "expected": [
+        true,
+        [
+          "S1"
+        ]
+      ],
+      "actual": [
+        true,
+        [
+          "S1"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SEC09-egress-deny",
+      "expected": [
+        false,
+        []
+      ],
+      "actual": [
+        false,
+        []
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SEC10-egress-explicit",
+      "expected": [
+        true,
+        [
+          "S1"
+        ]
+      ],
+      "actual": [
+        true,
+        [
+          "S1"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "ALG01-two-paths",
+      "expected": 2,
+      "actual": 2,
+      "status": "PASS"
+    },
+    {
+      "id": "ALG02-visible-paths",
+      "expected": [
+        [
+          "S1",
+          "S4",
+          "S3"
+        ]
+      ],
+      "actual": [
+        [
+          "S1",
+          "S4",
+          "S3"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "ALG03-hidden-bridge",
+      "expected": [],
+      "actual": [],
+      "status": "PASS"
+    },
+    {
+      "id": "DOC01-distinct-derivative",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "DOC02-original-unchanged",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "PKG01-deterministic-manifest",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "PKG02-corruption-detected",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "PKG03-reproducible-zip",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "PKG04-zip-roundtrip",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    }
+  ]
+}
