@@ -1,0 +1,79 @@
+# R03 W0 CLOSURE 002 — canonical evidence & decision register v0.2
+2026-12-12. Research Lead handoff candidate; no W1 approval.
+Supersedes v0.1 for classification/decisions, preserves raw historical report at e3dc4209bdbfb239c44de53b2ab33b67c893d18c / docs/research/w0/R03-community-competitive-intelligence.md (blob 8bc5b9f40b686760a49dffa276d5cd0885d19a40). Authority: #18 comment 7652015533; R10 review 0bfe92fb66ef2bbb259da484442120a54a30d831 F05. No broad resampling; focused source correction, explicit unknowns, safety-gate repair.
+
+## Unified register
+Source date/access as inherited v0.1 except rechecks explicitly noted (12 Dec 2026). All public citations paraphrased/minimized; no participant identifiers, attachments, copied source code or private family details. Rights to quote/reuse assets not assumed; references only, no license grant inferred. Each row is a source-level entry, not a customer. Group U03/V11 same article G-OS; U01 multiple pages one group; U05 duplicated storefront rendering one review, not two. No denominator, prevalence, market size or demand ranking. Inherited entries not independently reopened remain provisional, not newly verified. Direct access means source content observed, NOT underlying claim proven.
+| ID | URL | Inherited observation/claim | Corrected classification & limit | Decisions |
+|---|---|---|---|---|
+| U01 | [VOZ 30/03/2026](https://voz.vn/t/co-bac-nao-nghi-den-chuyen-lam-gia-pha-chua.1222989/) | Wants own branch independent of family disputes; preserve voice, videos, life stories | INDEXED_SIGNAL; direct open failed; indexed full excerpts recovered 30 Mar 2026; opposition and paper alternative visible; one thread; REPORTED; one self-selected thread, not demand magnitude | D03,D05 |
+| U02 | [VOZ Nov 2022 p3](https://voz.vn/t/phan-mem-ve-gia-pha-di-kem-thong-tin-anh-va-dia-chi-sdt.651746/page-3) | Mobile updates on visits, online storage concerns, kinship clarity, permission and announcements | SIGNAL_ONLY provisional; direct page title/content retrieved, detailed mobile claim not reverified in this pass; REPORTED; developer pitch in same thread excluded from user-side signals; older sample | D01,D04 |
+| U03 | [GenK Feb 2026](https://genk.vn/cu-dan-mang-ru-nhau-soi-lai-to-tien-bang-code-mot-du-an-gia-pha-dang-khien-cong-dong-vua-tai-ve-vua-hoi-ho-tro-da-the-165260224001943334.chn) | Questions on historical multiple unions, privacy and source access | SECONDARY_ONLY; shared group G-OS with V11; REPORTED secondary reporting; original group not inspected | D02 |
+| U04 | [WhiteHat Feb 2026](https://wargame.whitehat.vn/threads/gia-pha-truc-tuyen-canh-bao-rui-ro-du-lieu-ca-nhan-va-goc-nhin-tu-du-an-ma-nguon-mo.19261/) | Family data can become exposed; distinguishes hosting approaches | SECONDARY_ONLY commentary; not security audit; OBSERVED security commentary, not audit of any implementation; vendor reply not verification | D03,D08 |
+| U05 | [App Store Phả Tuệ](https://apps.apple.com/vn/app/ph%E1%BA%A3-tu%E1%BB%87-gia-ph%E1%BA%A3-4-0/id1481584566) | Review asks for affordable 2–4 family trees; other reviews discuss relationship clarity and support | SIGNAL_ONLY; review text directly rechecked; duplicated display counted once; separate vendor description and privacy self-report; REPORTED; visible reviews only, selected storefront, no willingness-to-pay measurement | D04,D06 |
+| U06 | [Reddit collaborative genealogy Jan 2026](https://www.reddit.com/r/Genealogy/comments/1q6arp2/looking_for_genealogy_software_collaborative_work/) | Collaboration, easy tree editing, control and GEDCOM support | SIGNAL_ONLY provisional; inherited v0.1; NOT RECHECKED; REPORTED; international self-selected post | D01,D04,D07 |
+| U07 | [Reddit backup](https://www.reddit.com/r/Genealogy/comments/1bmepxm) | Concern about ongoing fees and dependence on hosted data | SIGNAL_ONLY provisional; inherited v0.1; NOT RECHECKED; REPORTED; one thread, 2024 | D01,D06,D08 |
+| U08 | [Reddit large family collaboration](https://www.reddit.com/r/Genealogy/comments/1jmj5ut) | Distributed data collection, interoperability errors, duplicate reconciliation | SIGNAL_ONLY provisional; inherited v0.1; NOT RECHECKED; REPORTED; several anecdotes in one thread; not reproduced | D07,D08 |
+| U09 | [Reddit offline supplementation](https://www.reddit.com/r/Genealogy/comments/1uw754i/software_vs_online_family_tree/) | Reported lossy export and offline backup preference | SIGNAL_ONLY provisional; inherited v0.1; NOT RECHECKED; REPORTED; not an independently measured product defect | D01,D07 |
+| U10 | [Reddit security concern](https://www.reddit.com/r/Genealogy/comments/1tzo3yq/family_members_concern_about_data_securityfam/) | Long-established family record under one custodian; security disagreement | SIGNAL_ONLY provisional; inherited v0.1; NOT RECHECKED; REPORTED; single family, not generalizable | D03 |
+| V01 | [Phả Tuệ](https://phatue.vn/) | collaborative records, ritual and memory services | CLAIM_ONLY provisional; inherited v0.1; NOT RECHECKED; pricing/privacy and restore not tested; compare U05 | D05,D09 |
+| V02 | [Gia Phả Số](https://giaphaso.id.vn/dieu-kien-cung-cap-dich-vu) | free core, kinship, lunar dates, books, GEDCOM, collaboration | CLAIM_ONLY provisional; inherited v0.1; NOT RECHECKED; policy claim; limits can change | D04,D06 |
+| V03 | [Gia Phả Đại Việt](https://giaphadaiviet.vn/) | free and paid tiers, family site, phả ký, kinship | CLAIM_ONLY provisional; inherited v0.1; NOT RECHECKED; listed commercial model only; no adoption data | D06,D09 |
+| V04 | [Thiên Phả Số](https://thienphaso.vn/) | kinship, collaboration, family fund and media | CLAIM_ONLY provisional; inherited v0.1; NOT RECHECKED; founder narrative is supplier evidence | D04,D09 |
+| V05 | [Việt Phả Đồ](https://vietphado.com/) | trees, relatives' contributions, stories | CLAIM_ONLY provisional; inherited v0.1; NOT RECHECKED; free claim not TCO | D05 |
+| V06 | [Dòng Họ Việt](https://eyeq-tps.eyeq.tech/support/) | lunar reminders, oral memory, PDF | CLAIM_ONLY provisional; inherited v0.1; NOT RECHECKED; no runtime validation | D05 |
+| V07 | [Gia Phả Việt](https://lapgiapha.com/tinh-nang) | ritual reminders, historical documents, book printing | CLAIM_ONLY provisional; inherited v0.1; NOT RECHECKED; no runtime validation | D04 |
+| V08 | [Gramps Web](https://www.grampsweb.org/features/) | collaboration, multiple export formats, media and account backup | CLAIM_ONLY; official features page directly rechecked; check restoration separately; license and hosting costs not audited | D01,D07 |
+| V09 | [webtrees](https://webtrees.net/) / [privacy](https://webtrees.net/user/privacy/) | self-hostable collaborative genealogy, privacy at record and tree levels | CLAIM_ONLY; official privacy page directly rechecked: tree default public, living-record rules; do not equate tree and record visibility; free software != zero maintenance; not audited | D01,D03 |
+| V10 | [FamilySearch private/group trees](https://articles.familysearch.org/hc/en-us/articles/41741935079195-How-does-Family-Tree-protect-the-privacy-of-living-people) / [group edits](https://articles.familysearch.org/hc/en-us/articles/41642557394715-Who-can-see-and-edit-people-in-a-family-group-tree) | separate private/group visibility for living people | CLAIM_ONLY provisional; inherited v0.1; NOT RECHECKED; not adopt public deceased default without cultural/consent analysis | D03 |
+| V11 | [Gia Phả OS reporting](https://genk.vn/cu-dan-mang-ru-nhau-soi-lai-to-tien-bang-code-mot-du-an-gia-pha-dang-khien-cong-dong-vua-tai-ve-vua-hoi-ho-tro-da-the-165260224001943334.chn) | reported open-source sharing and mobile tree | SECONDARY_ONLY; shares G-OS with U03; secondary only, exact repo/license/runtime pending | D02 |
+| S01 | [GEDCOM specifications](https://gedcom.io/specs/) / [GEDZip](https://gedcom.io/gedzip/) | standard exchange, newer media packaging | REFERENCE_ONLY; official specification 7.0.18, 17 Feb 2026, Apache-2.0 with NOTICE for derived work; not verified implementation; reference not product compliance; 5.5.1 and 7 interoperability must be tested independently | D07 |
+| X01 | same U01 source, indexed page 1 | Some participants favor a paper/photo alternative or doubt future interest; one reports difficulty making paper records | INDEXED_SIGNAL; contradictory views within same thread, not additional independent sample | D04,D05,D09 |
+| X02 | same U05 App Store listing, privacy section | Developer privacy disclosure is unverified by Apple; app description markets privacy | CLAIM_ONLY; not evidence of actual network behavior or breach | D03,D08 |
+| L01 | v0.1 legacy main file blobs (see pinned predecessor) | Offline/backup, identity merge and GEDCOM claims | DOCUMENT_ONLY; not RC2 runtime | D01,D02,D07,D08 |
+| E02 | R03-evidence-gate.mjs in same branch | Isolated evidence-classification test, exact commit d6ce38d91a3f29cd38b85ac31888710548525607 | SCOPED_ISOLATED; self-authored policy, no external product/runtime evidence | process only |
+| X03 | competitor runtime | None executed by R03 | UNKNOWN / NOT RUN; no tested security, accessibility, performance or restore claim | all |
+| X04 | primary fieldwork and adoption | No interviews or measured willingness-to-pay | UNKNOWN / NOT RUN; requires Founder consent coordination | all |
+U01 correction: direct retrieval failed again; search index returned dated opening post and replies, enough to retain as indexed lead only, not full live-source verification. Page 3 https://voz.vn/t/co-bac-nao-nghi-den-chuyen-lam-gia-pha-chua.1222989/page-3 also indexed; same source group. Counterevidence retained, not a second demand vote. Original community screenshot corpus not supplied in this turn; not reconstructed. U06–U10/V01–V07/V10/V11 and U03–U04 not fully rechecked; no blanket certification.
+## Decision matrix (unified links; all candidates)
+| ID | Action | Evidence links / counterevidence | Test oracle / owner / state |
+|---|---|---|---|
+| D01 | KEEP candidate offline + portable ownership; not architecture lock | U02,U06,U07,U09,V08,V09,L01; cloud collaboration may matter | R07/09 fresh-device restore without original service, 0 silent loss; NOT RUN by R03 |
+| D02 | KEEP candidate multi-union/alias | U03,V11,L01 one secondary group; no prevalence | R04 synthetic identity and multi-path oracle; refer exact R04 handoff, not R03 product verification |
+| D03 | IMPROVE explicit scope, consent, private defaults | U01,U04,U10,V09,V10,X02; public tree default differs from private records | R07/09 deny-default, scope/revoke/export and hidden-edge probes; NOT RUN by R03 |
+| D04 | IMPROVE mobile contribution and contextual kinship | U02,U05,U06,V02,V04,V07,X01; paper may suffice | R01/02/08 observe independent/assisted task; NOT RUN |
+| D05 | EXPERIMENT memory archive vs simple tree | U01,V01,V05,V06,X01; interest/effort contradictory | R02/06/08 consented read-back, source custody and restore; NOT RUN |
+| D06 | EXPERIMENT costs and small-family service | U05,U07,V02,V03; one review ≠ price elasticity | R02/08 neutral alternatives, no pricing conclusion; NOT RUN |
+| D07 | EXPERIMENT GEDCOM 5.5.1/7 media + loss report | U06,U08,U09,V08,S01,L01; spec ≠ interoperability | R06/09 round-trip fixtures compare version, provenance and explicit loss; NOT RUN by R03 |
+| D08 | REJECT default public indexing, silent name/year merge, mandatory payment to retrieve own data | U04,U07,U08,X02,L01; safety policy not market finding | R04/07/09 collision/no leakage/export; NOT RUN by R03 |
+| D09 | DEFER virtual offerings, funds, public social feeds | V01,V03,V04,X01; supplier-led only in reviewed sample | require actual job, consent and governance; NOT RUN |
+## R03-E02 evidence gate repair
+Executed in isolated JavaScript tool runtime on synthetic records. Reproduce with Node >=18: node docs/research/w0/R03-evidence-gate.mjs. Node itself NOT RUN here; same JS functions and fixtures executed in isolated tool. Oracle is self-authored, not independent. Actual results:
+- C01: expected SIGNAL_ONLY; actual SIGNAL_ONLY; PASS
+- C02: expected BLOCK; actual BLOCK; PASS
+- C03: expected BLOCK; actual BLOCK; PASS
+- C04: expected BLOCK; actual BLOCK; PASS
+- C05: expected BLOCK; actual BLOCK; PASS
+- C06: expected BLOCK; actual BLOCK; PASS
+- C07: expected CLAIM_ONLY; actual CLAIM_ONLY; PASS
+- C08: expected SIGNAL_ONLY; actual SIGNAL_ONLY; PASS
+- C09: expected HOLD_SOURCE; actual HOLD_SOURCE; PASS
+- C10: expected INDEXED_SIGNAL; actual INDEXED_SIGNAL; PASS
+- C11: expected REFERENCE_ONLY; actual REFERENCE_ONLY; PASS
+- C12: expected SECONDARY_ONLY; actual SECONDARY_ONLY; PASS
+- C13: expected DOCUMENT_ONLY; actual DOCUMENT_ONLY; PASS
+- C14: expected SCOPED_ISOLATED; actual SCOPED_ISOLATED; PASS
+- C15: expected SCOPED_PRODUCT; actual SCOPED_PRODUCT; PASS
+- C16: expected HOLD_RUNTIME; actual HOLD_RUNTIME; PASS
+- C17: expected HOLD_RUNTIME; actual HOLD_RUNTIME; PASS
+- C18: expected HOLD_RUNTIME; actual HOLD_RUNTIME; PASS
+- C19: expected BLOCK; actual BLOCK; PASS
+- C20: expected HOLD_METADATA; actual HOLD_METADATA; PASS
+- C21: expected UNKNOWN; actual UNKNOWN; PASS
+- C22: expected HOLD_METADATA; actual HOLD_METADATA; PASS
+- C23: expected 2; actual 2; PASS
+Old v0.1 negative controls executed: N01 returned SCOPED_RUNTIME, desired BLOCK_OR_UNKNOWN; N02 returned SIGNAL_ONLY, desired BLOCK_WITHOUT_RIGHTS; N03 returned SCOPED_RUNTIME, desired BLOCK. Missing consent/rights defaults and unrecognized runtime labels unsafe. New gate explicitly requires cleared disposition, provenance, source group, sensitivity and runtime-specific metadata; public_minimized requires separate actual review, not merely public access. It does not authenticate artifacts or prove authorization, representative sampling, or actual product runtime. C23 counts unique source groups, not persons. No production policy deployed. No capability level certification. No hidden/private family input used. Product/security certification NOT RUN.
+## Joint formative protocol (handoff R01/R02/R08)
+Use existing R02 interviewer protocol and R08 A/B/C alternatives; do not create competing study. Suggested additions in plain Vietnamese: Lần gần nhất bác/anh/chị tra cứu hoặc bổ sung gia phả là khi nào, đã làm thế nào? Có việc nào giấy/ảnh hiện tại làm tốt hơn app? Ai có thể xem, sửa hay chuyển giao bản ghi khi người giữ không còn quản lý? Nếu hai người kể khác nhau thì gia đình xử lý ra sao? Khi mất điện thoại, gia đình muốn lấy lại dữ liệu bằng cách nào? Có điều gì không muốn lưu hoặc chia sẻ? Nếu chỉ có một lựa chọn để giữ lại, vì sao? Ask actual recent episode before concept, allow refusal, no names/addresses/images in public logs; support oral/paper/read-back. Separate observed action, reported experience, analyst inference, contradictory preference, consent and visibility. R02 leads recruitment with Founder; R08 compares concepts without winner; R01 cultural variation; R03 codes claims/source groups. Interviews NOT RUN, no fabricated answer. Exploratory 6–10 candidate sample is not representative.
+## Closure
+Internal R03 register and fail-closed lab DELIVERED for Research Lead/R10. F05 fieldwork and direct competitor runtime remain HOLD/NOT RUN; selective source recheck incomplete and U01 direct access unresolved. R10 should independently execute exact script, challenge fabricated metadata and scope, dedup and source attribution; Research Lead decides whether scoped internal research can close with explicitly deferred external validation. No W1 opening, merge, deployment, schema commitment, UI or product edits. Privacy review: only public URLs/minimized paraphrase and synthetic fixture data; existing asset classification remains R07/Founder privately, no identifiable paths repeated.
