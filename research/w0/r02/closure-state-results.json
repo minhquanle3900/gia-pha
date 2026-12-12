@@ -1,0 +1,229 @@
+{
+  "explicit": {
+    "total": 35,
+    "passed": 35,
+    "rows": [
+      {
+        "id": "F15a",
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "F15b",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "F15c",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "F15d",
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "F15e",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "F15f",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C07",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C08",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C09",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C10",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C11",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C12",
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "C13",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C14",
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "C15",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C16",
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "C17",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C18",
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "C19",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C20",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C21",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C22",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C23",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C24",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C25",
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "C26",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C27",
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "C28",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C29",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C30",
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "C31",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C32",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C33",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C34",
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "C35",
+        "expected": true,
+        "actual": true
+      }
+    ]
+  },
+  "mutations": [
+    {
+      "m": "ignoreScope",
+      "killed": [
+        "F15b",
+        "F15c",
+        "C13",
+        "C15",
+        "C34"
+      ]
+    },
+    {
+      "m": "ignoreWithdrawal",
+      "killed": [
+        "C07",
+        "C08",
+        "C09",
+        "C33"
+      ]
+    },
+    {
+      "m": "ignoreShare",
+      "killed": [
+        "C10",
+        "C19",
+        "C32"
+      ]
+    },
+    {
+      "m": "ignoreReview",
+      "killed": [
+        "F15e"
+      ]
+    },
+    {
+      "m": "unknownRole",
+      "killed": [
+        "C20"
+      ]
+    }
+  ],
+  "crossProduct": {
+    "states": 144,
+    "checks": 1008,
+    "failures": []
+  }
+}
