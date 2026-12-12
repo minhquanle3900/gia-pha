@@ -1,0 +1,168 @@
+{
+  "sqlite": "3.46.1",
+  "method": "python /tmp/r04_sql_lab.py, local SQLite :memory:, stdout transcribed; reproduction python sqlite-transaction-lab.py",
+  "results": [
+    {
+      "id": "failure rolls back",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "id": "unchanged",
+      "expected": [
+        [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ]
+        ],
+        [
+          [
+            "C",
+            "B",
+            "literal",
+            "S"
+          ]
+        ],
+        [
+          [
+            0
+          ]
+        ],
+        []
+      ],
+      "actual": [
+        [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ]
+        ],
+        [
+          [
+            "C",
+            "B",
+            "literal",
+            "S"
+          ]
+        ],
+        [
+          [
+            0
+          ]
+        ],
+        []
+      ],
+      "passed": true
+    },
+    {
+      "id": "merge",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "raw source retained",
+      "expected": [
+        [
+          "C",
+          "A",
+          "literal",
+          "S"
+        ]
+      ],
+      "actual": [
+        [
+          "C",
+          "A",
+          "literal",
+          "S"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "id": "stale rejected",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "id": "reverse",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "id": "original rows restored",
+      "expected": [
+        [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ]
+        ],
+        [
+          [
+            "C",
+            "B",
+            "literal",
+            "S"
+          ]
+        ]
+      ],
+      "actual": [
+        [
+          [
+            "A"
+          ],
+          [
+            "B"
+          ]
+        ],
+        [
+          [
+            "C",
+            "B",
+            "literal",
+            "S"
+          ]
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "id": "audit retained",
+      "expected": [
+        [
+          "merge"
+        ],
+        [
+          "reverse"
+        ]
+      ],
+      "actual": [
+        [
+          "merge"
+        ],
+        [
+          "reverse"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "id": "stale undo rejected",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    }
+  ]
+}
