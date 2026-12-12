@@ -1,0 +1,114 @@
+{
+  "execution": "isolated JavaScript in ChatGPT tool; same oracle and case data as lab script; Node reproduction not separately run",
+  "baseline": "candidate research model, NOT RC2 runtime",
+  "results": [
+    {
+      "id": "F01 multi-union child D",
+      "expected": "A,B",
+      "actual": "A,B",
+      "pass": true
+    },
+    {
+      "id": "F02 multi-union child E",
+      "expected": "A,C",
+      "actual": "A,C",
+      "pass": true
+    },
+    {
+      "id": "F03 person has two unions",
+      "expected": "U1,U2",
+      "actual": "U1,U2",
+      "pass": true
+    },
+    {
+      "id": "F04 step not blood",
+      "expected": "A,B",
+      "actual": "A,B",
+      "pass": true
+    },
+    {
+      "id": "F05 adoptive not blood",
+      "expected": "A,B",
+      "actual": "A,B",
+      "pass": true
+    },
+    {
+      "id": "F06 challenged parent not promoted",
+      "expected": "A,B",
+      "actual": "A,B",
+      "pass": true
+    },
+    {
+      "id": "F07 disputed evidence retained",
+      "expected": "A:bio:accepted,B:bio:accepted,C:unknown:unknown,F:bio:challenged",
+      "actual": "A:bio:accepted,B:bio:accepted,C:unknown:unknown,F:bio:challenged",
+      "pass": true
+    },
+    {
+      "id": "F08 same name candidates not merge",
+      "expected": "A,B",
+      "actual": "A,B",
+      "pass": true
+    },
+    {
+      "id": "F09 alias resolves candidate",
+      "expected": "A",
+      "actual": "A",
+      "pass": true
+    },
+    {
+      "id": "F10 biological cycle",
+      "expected": "bio-cycle",
+      "actual": "bio-cycle",
+      "pass": true
+    },
+    {
+      "id": "F11 self relation",
+      "expected": "self",
+      "actual": "self",
+      "pass": true
+    },
+    {
+      "id": "F12 missing endpoint",
+      "expected": "dangling",
+      "actual": "dangling",
+      "pass": true
+    },
+    {
+      "id": "F13 union partner mismatch",
+      "expected": "wrong-union",
+      "actual": "wrong-union",
+      "pass": true
+    },
+    {
+      "id": "F14 incomplete union",
+      "expected": "U3",
+      "actual": "U3",
+      "pass": true
+    },
+    {
+      "id": "F15 repeated ancestor legal DAG",
+      "expected": "A,B,C,D,E",
+      "actual": "A,B,C,D,E",
+      "pass": true
+    },
+    {
+      "id": "F16 unknown parent no invented identity",
+      "expected": "",
+      "actual": "",
+      "pass": true
+    },
+    {
+      "id": "F17 disputed cycle remains claim",
+      "expected": "valid",
+      "actual": "valid",
+      "pass": true
+    },
+    {
+      "id": "F18 remarriage same pair distinct event candidate",
+      "expected": "U1,U2,U3",
+      "actual": "U1,U2,U3",
+      "pass": true
+    }
+  ]
+}
