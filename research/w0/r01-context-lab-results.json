@@ -1,0 +1,340 @@
+{
+  "results": [
+    {
+      "id": "C01",
+      "expected": {
+        "state": "SUGGEST",
+        "label": "cậu"
+      },
+      "actual": {
+        "state": "SUGGEST",
+        "label": "cậu"
+      },
+      "pass": true
+    },
+    {
+      "id": "C02",
+      "expected": {
+        "state": "SUGGEST",
+        "label": "bác"
+      },
+      "actual": {
+        "state": "SUGGEST",
+        "label": "bác"
+      },
+      "pass": true
+    },
+    {
+      "id": "C03",
+      "expected": {
+        "state": "SUGGEST",
+        "label": "cậu"
+      },
+      "actual": {
+        "state": "SUGGEST",
+        "label": "cậu"
+      },
+      "pass": true
+    },
+    {
+      "id": "C04",
+      "expected": {
+        "state": "ASK",
+        "label": null
+      },
+      "actual": {
+        "state": "ASK",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C05",
+      "expected": {
+        "state": "ASK",
+        "label": null
+      },
+      "actual": {
+        "state": "ASK",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C06",
+      "expected": {
+        "state": "ASK",
+        "label": null
+      },
+      "actual": {
+        "state": "ASK",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C07",
+      "expected": {
+        "state": "ASK",
+        "label": null
+      },
+      "actual": {
+        "state": "ASK",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C08",
+      "expected": {
+        "state": "ASK",
+        "label": null
+      },
+      "actual": {
+        "state": "ASK",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C09",
+      "expected": {
+        "state": "ASK",
+        "label": null
+      },
+      "actual": {
+        "state": "ASK",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C10",
+      "expected": {
+        "state": "SUGGEST",
+        "label": "cậu"
+      },
+      "actual": {
+        "state": "SUGGEST",
+        "label": "cậu"
+      },
+      "pass": true
+    },
+    {
+      "id": "C11",
+      "expected": {
+        "state": "ASK",
+        "label": null
+      },
+      "actual": {
+        "state": "ASK",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C12",
+      "expected": {
+        "state": "ASK",
+        "label": null
+      },
+      "actual": {
+        "state": "ASK",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C13",
+      "expected": {
+        "state": "ASK",
+        "label": null
+      },
+      "actual": {
+        "state": "ASK",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C14",
+      "expected": {
+        "state": "SOCIAL_ONLY",
+        "label": null
+      },
+      "actual": {
+        "state": "SOCIAL_ONLY",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C15",
+      "expected": {
+        "state": "UNAVAILABLE",
+        "label": null
+      },
+      "actual": {
+        "state": "UNAVAILABLE",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C16",
+      "expected": {
+        "state": "UNAVAILABLE",
+        "label": null
+      },
+      "actual": {
+        "state": "UNAVAILABLE",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C17",
+      "expected": {
+        "state": "UNAVAILABLE",
+        "label": null
+      },
+      "actual": {
+        "state": "UNAVAILABLE",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C18",
+      "expected": {
+        "state": "UNAVAILABLE",
+        "label": null
+      },
+      "actual": {
+        "state": "UNAVAILABLE",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C19",
+      "expected": {
+        "state": "SUGGEST",
+        "label": "cậu"
+      },
+      "actual": {
+        "state": "SUGGEST",
+        "label": "cậu"
+      },
+      "pass": true
+    },
+    {
+      "id": "C20",
+      "expected": {
+        "state": "UNAVAILABLE",
+        "label": null
+      },
+      "actual": {
+        "state": "UNAVAILABLE",
+        "label": null
+      },
+      "pass": true
+    },
+    {
+      "id": "C21",
+      "expected": {
+        "state": "SUGGEST",
+        "label": "bác"
+      },
+      "actual": {
+        "state": "SUGGEST",
+        "label": "bác"
+      },
+      "pass": true
+    },
+    {
+      "id": "C22",
+      "expected": {
+        "state": "SUGGEST",
+        "label": "mẹ"
+      },
+      "actual": {
+        "state": "SUGGEST",
+        "label": "mẹ"
+      },
+      "pass": true
+    },
+    {
+      "id": "C23",
+      "expected": {
+        "state": "SUGGEST",
+        "label": "dượng"
+      },
+      "actual": {
+        "state": "SUGGEST",
+        "label": "dượng"
+      },
+      "pass": true
+    },
+    {
+      "id": "C24",
+      "expected": {
+        "state": "ASK",
+        "label": null
+      },
+      "actual": {
+        "state": "ASK",
+        "label": null
+      },
+      "pass": true
+    }
+  ],
+  "mutations": [
+    {
+      "mutation": "ignoreAuth",
+      "detected": [
+        "C15",
+        "C16",
+        "C20"
+      ]
+    },
+    {
+      "mutation": "includeHidden",
+      "detected": [
+        "C17",
+        "C19"
+      ]
+    },
+    {
+      "mutation": "firstPath",
+      "detected": [
+        "C08"
+      ]
+    },
+    {
+      "mutation": "ignoreScope",
+      "detected": [
+        "C04"
+      ]
+    },
+    {
+      "mutation": "familyFirst",
+      "detected": [
+        "C02"
+      ]
+    },
+    {
+      "mutation": "regionDefault",
+      "detected": [
+        "C04",
+        "C05",
+        "C06"
+      ]
+    }
+  ],
+  "passed": 24,
+  "total": 24,
+  "killed": 6,
+  "mutationTotal": 6,
+  "execution": "Code Mode JS isolate; same function bodies as committed Node script; Node command itself not run"
+}
