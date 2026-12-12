@@ -1,0 +1,1451 @@
+{
+  "method": "executed lab() in isolated JS tool; same function committed; Node reproduction not run",
+  "results": [
+    {
+      "id": "multi-path",
+      "expected": [
+        "A>B>D",
+        "A>C>D"
+      ],
+      "actual": [
+        "A>B>D",
+        "A>C>D"
+      ],
+      "pass": true
+    },
+    {
+      "id": "edge-order invariant",
+      "expected": {
+        "paths": [
+          "A>B>D",
+          "A>C>D"
+        ],
+        "truncated": false
+      },
+      "actual": {
+        "paths": [
+          "A>B>D",
+          "A>C>D"
+        ],
+        "truncated": false
+      },
+      "pass": true
+    },
+    {
+      "id": "bounded paths",
+      "expected": {
+        "paths": [
+          "A>B>D"
+        ],
+        "truncated": true
+      },
+      "actual": {
+        "paths": [
+          "A>B>D"
+        ],
+        "truncated": true
+      },
+      "pass": true
+    },
+    {
+      "id": "budget exhaustion explicit",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "former not active",
+      "expected": [
+        {
+          "id": "U1",
+          "state": "former"
+        },
+        {
+          "id": "U2",
+          "state": "active"
+        }
+      ],
+      "actual": [
+        {
+          "id": "U1",
+          "state": "former"
+        },
+        {
+          "id": "U2",
+          "state": "active"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "unknown episode",
+      "expected": [
+        {
+          "id": "U3",
+          "state": "unknown"
+        }
+      ],
+      "actual": [
+        {
+          "id": "U3",
+          "state": "unknown"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "unknown observation year",
+      "expected": [
+        {
+          "id": "U1",
+          "state": "unknown"
+        },
+        {
+          "id": "U2",
+          "state": "unknown"
+        }
+      ],
+      "actual": [
+        {
+          "id": "U1",
+          "state": "unknown"
+        },
+        {
+          "id": "U2",
+          "state": "unknown"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "distinct episodes",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "unknown and adoptive not blood",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "id": "challenged claim not blood",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "id": "review plus private can coexist",
+      "expected": [
+        "challenged",
+        "private"
+      ],
+      "actual": [
+        "challenged",
+        "private"
+      ],
+      "pass": true
+    },
+    {
+      "id": "review plus private hidden for viewer",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "hidden intermediary no path",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "id": "authorized private path",
+      "expected": [
+        "H>B>D"
+      ],
+      "actual": [
+        "H>B>D"
+      ],
+      "pass": true
+    },
+    {
+      "id": "revoked consent no direct path",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "unknown consent deny",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "unknown role deny",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "noninterference hidden topology",
+      "expected": {
+        "paths": [],
+        "truncated": false
+      },
+      "actual": {
+        "paths": [],
+        "truncated": false
+      },
+      "pass": true
+    },
+    {
+      "id": "negative control traverse-before-filter detected",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "malformed enum",
+      "expected": [
+        "enum"
+      ],
+      "actual": [
+        "enum"
+      ],
+      "pass": true
+    },
+    {
+      "id": "third parent warning",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "accepted cycle rejected",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "challenged cycle retained",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "id": "missing provenance rejected",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "merge accepted",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "merge raw and source retained",
+      "expected": [
+        [
+          "1",
+          "synthetic-1",
+          "S-1"
+        ],
+        [
+          "2",
+          "synthetic-2",
+          "S-2"
+        ],
+        [
+          "3",
+          "synthetic-3",
+          "S-3"
+        ],
+        [
+          "4",
+          "synthetic-4",
+          "S-4"
+        ],
+        [
+          "5",
+          "synthetic-5",
+          "S-5"
+        ],
+        [
+          "6",
+          "synthetic-6",
+          "S-6"
+        ],
+        [
+          "7",
+          "synthetic-7",
+          "S-7"
+        ],
+        [
+          "8",
+          "synthetic-8",
+          "S-8"
+        ],
+        [
+          "9",
+          "synthetic-9",
+          "S-9"
+        ],
+        [
+          "10",
+          "synthetic-10",
+          "S-10"
+        ]
+      ],
+      "actual": [
+        [
+          "1",
+          "synthetic-1",
+          "S-1"
+        ],
+        [
+          "2",
+          "synthetic-2",
+          "S-2"
+        ],
+        [
+          "3",
+          "synthetic-3",
+          "S-3"
+        ],
+        [
+          "4",
+          "synthetic-4",
+          "S-4"
+        ],
+        [
+          "5",
+          "synthetic-5",
+          "S-5"
+        ],
+        [
+          "6",
+          "synthetic-6",
+          "S-6"
+        ],
+        [
+          "7",
+          "synthetic-7",
+          "S-7"
+        ],
+        [
+          "8",
+          "synthetic-8",
+          "S-8"
+        ],
+        [
+          "9",
+          "synthetic-9",
+          "S-9"
+        ],
+        [
+          "10",
+          "synthetic-10",
+          "S-10"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "id": "redirect",
+      "expected": "F",
+      "actual": "F",
+      "pass": true
+    },
+    {
+      "id": "merge no visibility elevation",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "injected failure unchanged",
+      "expected": {
+        "people": [
+          {
+            "id": "A"
+          },
+          {
+            "id": "B"
+          },
+          {
+            "id": "C"
+          },
+          {
+            "id": "D"
+          },
+          {
+            "id": "E"
+          },
+          {
+            "id": "F"
+          },
+          {
+            "id": "H"
+          },
+          {
+            "id": "X"
+          }
+        ],
+        "claims": [
+          {
+            "id": "1",
+            "p": "A",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-1",
+            "raw": "synthetic-1"
+          },
+          {
+            "id": "2",
+            "p": "A",
+            "c": "C",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-2",
+            "raw": "synthetic-2"
+          },
+          {
+            "id": "3",
+            "p": "B",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-3",
+            "raw": "synthetic-3"
+          },
+          {
+            "id": "4",
+            "p": "C",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-4",
+            "raw": "synthetic-4"
+          },
+          {
+            "id": "5",
+            "p": "D",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-5",
+            "raw": "synthetic-5"
+          },
+          {
+            "id": "6",
+            "p": "H",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-6",
+            "raw": "synthetic-6"
+          },
+          {
+            "id": "7",
+            "p": "X",
+            "c": "D",
+            "type": "bio",
+            "review": "challenged",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-7",
+            "raw": "synthetic-7"
+          },
+          {
+            "id": "8",
+            "p": "F",
+            "c": "D",
+            "type": "unknown",
+            "review": "unknown",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-8",
+            "raw": "synthetic-8"
+          },
+          {
+            "id": "9",
+            "p": "F",
+            "c": "D",
+            "type": "adoptive",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-9",
+            "raw": "synthetic-9"
+          },
+          {
+            "id": "10",
+            "p": "H",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "revoked",
+            "source": "S-10",
+            "raw": "synthetic-10"
+          }
+        ],
+        "unions": [
+          {
+            "id": "U1",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1900,
+            "end": 1910
+          },
+          {
+            "id": "U2",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1920,
+            "end": 1930
+          },
+          {
+            "id": "U3",
+            "partners": [
+              "B",
+              "C"
+            ],
+            "start": null,
+            "end": null
+          }
+        ],
+        "redirects": {},
+        "revision": 0,
+        "audit": []
+      },
+      "actual": {
+        "people": [
+          {
+            "id": "A"
+          },
+          {
+            "id": "B"
+          },
+          {
+            "id": "C"
+          },
+          {
+            "id": "D"
+          },
+          {
+            "id": "E"
+          },
+          {
+            "id": "F"
+          },
+          {
+            "id": "H"
+          },
+          {
+            "id": "X"
+          }
+        ],
+        "claims": [
+          {
+            "id": "1",
+            "p": "A",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-1",
+            "raw": "synthetic-1"
+          },
+          {
+            "id": "2",
+            "p": "A",
+            "c": "C",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-2",
+            "raw": "synthetic-2"
+          },
+          {
+            "id": "3",
+            "p": "B",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-3",
+            "raw": "synthetic-3"
+          },
+          {
+            "id": "4",
+            "p": "C",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-4",
+            "raw": "synthetic-4"
+          },
+          {
+            "id": "5",
+            "p": "D",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-5",
+            "raw": "synthetic-5"
+          },
+          {
+            "id": "6",
+            "p": "H",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-6",
+            "raw": "synthetic-6"
+          },
+          {
+            "id": "7",
+            "p": "X",
+            "c": "D",
+            "type": "bio",
+            "review": "challenged",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-7",
+            "raw": "synthetic-7"
+          },
+          {
+            "id": "8",
+            "p": "F",
+            "c": "D",
+            "type": "unknown",
+            "review": "unknown",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-8",
+            "raw": "synthetic-8"
+          },
+          {
+            "id": "9",
+            "p": "F",
+            "c": "D",
+            "type": "adoptive",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-9",
+            "raw": "synthetic-9"
+          },
+          {
+            "id": "10",
+            "p": "H",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "revoked",
+            "source": "S-10",
+            "raw": "synthetic-10"
+          }
+        ],
+        "unions": [
+          {
+            "id": "U1",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1900,
+            "end": 1910
+          },
+          {
+            "id": "U2",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1920,
+            "end": 1930
+          },
+          {
+            "id": "U3",
+            "partners": [
+              "B",
+              "C"
+            ],
+            "start": null,
+            "end": null
+          }
+        ],
+        "redirects": {},
+        "revision": 0,
+        "audit": []
+      },
+      "pass": true
+    },
+    {
+      "id": "merge invalid cycle unchanged",
+      "expected": {
+        "people": [
+          {
+            "id": "A"
+          },
+          {
+            "id": "B"
+          },
+          {
+            "id": "C"
+          },
+          {
+            "id": "D"
+          },
+          {
+            "id": "E"
+          },
+          {
+            "id": "F"
+          },
+          {
+            "id": "H"
+          },
+          {
+            "id": "X"
+          }
+        ],
+        "claims": [
+          {
+            "id": "1",
+            "p": "A",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-1",
+            "raw": "synthetic-1"
+          },
+          {
+            "id": "2",
+            "p": "A",
+            "c": "C",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-2",
+            "raw": "synthetic-2"
+          },
+          {
+            "id": "3",
+            "p": "B",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-3",
+            "raw": "synthetic-3"
+          },
+          {
+            "id": "4",
+            "p": "C",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-4",
+            "raw": "synthetic-4"
+          },
+          {
+            "id": "5",
+            "p": "D",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-5",
+            "raw": "synthetic-5"
+          },
+          {
+            "id": "6",
+            "p": "H",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-6",
+            "raw": "synthetic-6"
+          },
+          {
+            "id": "7",
+            "p": "X",
+            "c": "D",
+            "type": "bio",
+            "review": "challenged",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-7",
+            "raw": "synthetic-7"
+          },
+          {
+            "id": "8",
+            "p": "F",
+            "c": "D",
+            "type": "unknown",
+            "review": "unknown",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-8",
+            "raw": "synthetic-8"
+          },
+          {
+            "id": "9",
+            "p": "F",
+            "c": "D",
+            "type": "adoptive",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-9",
+            "raw": "synthetic-9"
+          },
+          {
+            "id": "10",
+            "p": "H",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "revoked",
+            "source": "S-10",
+            "raw": "synthetic-10"
+          }
+        ],
+        "unions": [
+          {
+            "id": "U1",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1900,
+            "end": 1910
+          },
+          {
+            "id": "U2",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1920,
+            "end": 1930
+          },
+          {
+            "id": "U3",
+            "partners": [
+              "B",
+              "C"
+            ],
+            "start": null,
+            "end": null
+          }
+        ],
+        "redirects": {},
+        "revision": 0,
+        "audit": []
+      },
+      "actual": {
+        "people": [
+          {
+            "id": "A"
+          },
+          {
+            "id": "B"
+          },
+          {
+            "id": "C"
+          },
+          {
+            "id": "D"
+          },
+          {
+            "id": "E"
+          },
+          {
+            "id": "F"
+          },
+          {
+            "id": "H"
+          },
+          {
+            "id": "X"
+          }
+        ],
+        "claims": [
+          {
+            "id": "1",
+            "p": "A",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-1",
+            "raw": "synthetic-1"
+          },
+          {
+            "id": "2",
+            "p": "A",
+            "c": "C",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-2",
+            "raw": "synthetic-2"
+          },
+          {
+            "id": "3",
+            "p": "B",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-3",
+            "raw": "synthetic-3"
+          },
+          {
+            "id": "4",
+            "p": "C",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-4",
+            "raw": "synthetic-4"
+          },
+          {
+            "id": "5",
+            "p": "D",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-5",
+            "raw": "synthetic-5"
+          },
+          {
+            "id": "6",
+            "p": "H",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-6",
+            "raw": "synthetic-6"
+          },
+          {
+            "id": "7",
+            "p": "X",
+            "c": "D",
+            "type": "bio",
+            "review": "challenged",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-7",
+            "raw": "synthetic-7"
+          },
+          {
+            "id": "8",
+            "p": "F",
+            "c": "D",
+            "type": "unknown",
+            "review": "unknown",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-8",
+            "raw": "synthetic-8"
+          },
+          {
+            "id": "9",
+            "p": "F",
+            "c": "D",
+            "type": "adoptive",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-9",
+            "raw": "synthetic-9"
+          },
+          {
+            "id": "10",
+            "p": "H",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "revoked",
+            "source": "S-10",
+            "raw": "synthetic-10"
+          }
+        ],
+        "unions": [
+          {
+            "id": "U1",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1900,
+            "end": 1910
+          },
+          {
+            "id": "U2",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1920,
+            "end": 1930
+          },
+          {
+            "id": "U3",
+            "partners": [
+              "B",
+              "C"
+            ],
+            "start": null,
+            "end": null
+          }
+        ],
+        "redirects": {},
+        "revision": 0,
+        "audit": []
+      },
+      "pass": true
+    },
+    {
+      "id": "stale writer denied",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "reverse graph restores original",
+      "expected": [
+        [
+          {
+            "id": "A"
+          },
+          {
+            "id": "B"
+          },
+          {
+            "id": "C"
+          },
+          {
+            "id": "D"
+          },
+          {
+            "id": "E"
+          },
+          {
+            "id": "F"
+          },
+          {
+            "id": "H"
+          },
+          {
+            "id": "X"
+          }
+        ],
+        [
+          {
+            "id": "1",
+            "p": "A",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-1",
+            "raw": "synthetic-1"
+          },
+          {
+            "id": "2",
+            "p": "A",
+            "c": "C",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-2",
+            "raw": "synthetic-2"
+          },
+          {
+            "id": "3",
+            "p": "B",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-3",
+            "raw": "synthetic-3"
+          },
+          {
+            "id": "4",
+            "p": "C",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-4",
+            "raw": "synthetic-4"
+          },
+          {
+            "id": "5",
+            "p": "D",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-5",
+            "raw": "synthetic-5"
+          },
+          {
+            "id": "6",
+            "p": "H",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-6",
+            "raw": "synthetic-6"
+          },
+          {
+            "id": "7",
+            "p": "X",
+            "c": "D",
+            "type": "bio",
+            "review": "challenged",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-7",
+            "raw": "synthetic-7"
+          },
+          {
+            "id": "8",
+            "p": "F",
+            "c": "D",
+            "type": "unknown",
+            "review": "unknown",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-8",
+            "raw": "synthetic-8"
+          },
+          {
+            "id": "9",
+            "p": "F",
+            "c": "D",
+            "type": "adoptive",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-9",
+            "raw": "synthetic-9"
+          },
+          {
+            "id": "10",
+            "p": "H",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "revoked",
+            "source": "S-10",
+            "raw": "synthetic-10"
+          }
+        ],
+        [
+          {
+            "id": "U1",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1900,
+            "end": 1910
+          },
+          {
+            "id": "U2",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1920,
+            "end": 1930
+          },
+          {
+            "id": "U3",
+            "partners": [
+              "B",
+              "C"
+            ],
+            "start": null,
+            "end": null
+          }
+        ],
+        {}
+      ],
+      "actual": [
+        [
+          {
+            "id": "A"
+          },
+          {
+            "id": "B"
+          },
+          {
+            "id": "C"
+          },
+          {
+            "id": "D"
+          },
+          {
+            "id": "E"
+          },
+          {
+            "id": "F"
+          },
+          {
+            "id": "H"
+          },
+          {
+            "id": "X"
+          }
+        ],
+        [
+          {
+            "id": "1",
+            "p": "A",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-1",
+            "raw": "synthetic-1"
+          },
+          {
+            "id": "2",
+            "p": "A",
+            "c": "C",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-2",
+            "raw": "synthetic-2"
+          },
+          {
+            "id": "3",
+            "p": "B",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-3",
+            "raw": "synthetic-3"
+          },
+          {
+            "id": "4",
+            "p": "C",
+            "c": "D",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-4",
+            "raw": "synthetic-4"
+          },
+          {
+            "id": "5",
+            "p": "D",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-5",
+            "raw": "synthetic-5"
+          },
+          {
+            "id": "6",
+            "p": "H",
+            "c": "B",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-6",
+            "raw": "synthetic-6"
+          },
+          {
+            "id": "7",
+            "p": "X",
+            "c": "D",
+            "type": "bio",
+            "review": "challenged",
+            "scope": "private",
+            "consent": "granted",
+            "source": "S-7",
+            "raw": "synthetic-7"
+          },
+          {
+            "id": "8",
+            "p": "F",
+            "c": "D",
+            "type": "unknown",
+            "review": "unknown",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-8",
+            "raw": "synthetic-8"
+          },
+          {
+            "id": "9",
+            "p": "F",
+            "c": "D",
+            "type": "adoptive",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "granted",
+            "source": "S-9",
+            "raw": "synthetic-9"
+          },
+          {
+            "id": "10",
+            "p": "H",
+            "c": "E",
+            "type": "bio",
+            "review": "accepted",
+            "scope": "family",
+            "consent": "revoked",
+            "source": "S-10",
+            "raw": "synthetic-10"
+          }
+        ],
+        [
+          {
+            "id": "U1",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1900,
+            "end": 1910
+          },
+          {
+            "id": "U2",
+            "partners": [
+              "A",
+              "F"
+            ],
+            "start": 1920,
+            "end": 1930
+          },
+          {
+            "id": "U3",
+            "partners": [
+              "B",
+              "C"
+            ],
+            "start": null,
+            "end": null
+          }
+        ],
+        {}
+      ],
+      "pass": true
+    },
+    {
+      "id": "reverse preserves audit",
+      "expected": [
+        "merge",
+        "reverse"
+      ],
+      "actual": [
+        "merge",
+        "reverse"
+      ],
+      "pass": true
+    },
+    {
+      "id": "stale reversal denied",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "repeated undo denied",
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "id": "100k linear graph validation",
+      "expected": [],
+      "actual": [],
+      "pass": true
+    },
+    {
+      "id": "100k graph bounded query",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ]
+}
